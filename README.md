@@ -1,4 +1,4 @@
-### English Description (Для международного репозитория)
+### English Description 
 
 ## AnyDesk Reset & Restore Script
 
@@ -38,7 +38,7 @@ This script performs a "clean start" for AnyDesk, which is a common troubleshoot
 
 ---
 
-### Русское Описание (Для русскоязычной аудитории)
+### Русское Описание 
 
 ## Скрипт для сброса и восстановления AnyDesk
 
